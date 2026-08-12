@@ -1,0 +1,1004 @@
+[
+  {
+    "referral_id": "REF-006720",
+    "delay_probability": 0.913287,
+    "risk_category": "HIGH",
+    "priority_rank": 1,
+    "priority_score": 94.36,
+    "summary": "Prior authorization was denied. The referral has been open for 14 days since clinic receipt. The payer has an elevated synthetic authorization-friction score. 1 of 2 patient-contact attempts were unsuccessful.",
+    "missing_documents": [],
+    "top_factors": [
+      {
+        "code": "authorization_denied",
+        "reason": "Prior authorization was denied.",
+        "evidence": "prior_auth_status=denied",
+        "estimated_probability_change": 0.408988
+      },
+      {
+        "code": "referral_age_elevated",
+        "reason": "The referral has been open for 14 days since clinic receipt.",
+        "evidence": "days_since_referral_received=14",
+        "estimated_probability_change": 0.205378
+      },
+      {
+        "code": "payer_friction_elevated",
+        "reason": "The payer has an elevated synthetic authorization-friction score.",
+        "evidence": "payer_friction_score=69.0/100",
+        "estimated_probability_change": 0.120589
+      },
+      {
+        "code": "unsuccessful_patient_contact",
+        "reason": "1 of 2 patient-contact attempts were unsuccessful.",
+        "evidence": "missed_patient_calls=1; patient_contact_attempts=2",
+        "estimated_probability_change": 0.035237
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-001363",
+    "delay_probability": 0.91245,
+    "risk_category": "HIGH",
+    "priority_rank": 2,
+    "priority_score": 94.31,
+    "summary": "Prior authorization is required but has not been started. The payer has a high synthetic authorization-friction score. The referral has been open for 20 days since clinic receipt. Supporting laboratory documents are missing. Patient scheduling difficulty is recorded as high.",
+    "missing_documents": [
+      "Laboratory documents"
+    ],
+    "top_factors": [
+      {
+        "code": "authorization_not_started",
+        "reason": "Prior authorization is required but has not been started.",
+        "evidence": "prior_auth_required=true; prior_auth_status=not_started",
+        "estimated_probability_change": 0.085336
+      },
+      {
+        "code": "payer_friction_high",
+        "reason": "The payer has a high synthetic authorization-friction score.",
+        "evidence": "payer_friction_score=83.2/100",
+        "estimated_probability_change": 0.070177
+      },
+      {
+        "code": "referral_age_elevated",
+        "reason": "The referral has been open for 20 days since clinic receipt.",
+        "evidence": "days_since_referral_received=20",
+        "estimated_probability_change": 0.060739
+      },
+      {
+        "code": "labs_missing",
+        "reason": "Supporting laboratory documents are missing.",
+        "evidence": "labs_received=false",
+        "estimated_probability_change": 0.051403
+      },
+      {
+        "code": "scheduling_difficulty_high",
+        "reason": "Patient scheduling difficulty is recorded as high.",
+        "evidence": "patient_scheduling_difficulty=high",
+        "estimated_probability_change": 0.013566
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-005534",
+    "delay_probability": 0.894975,
+    "risk_category": "HIGH",
+    "priority_rank": 3,
+    "priority_score": 93.17,
+    "summary": "Prior authorization was denied. The referral has been open for 30 days since clinic receipt. Supporting laboratory documents are missing.",
+    "missing_documents": [
+      "Laboratory documents"
+    ],
+    "top_factors": [
+      {
+        "code": "authorization_denied",
+        "reason": "Prior authorization was denied.",
+        "evidence": "prior_auth_status=denied",
+        "estimated_probability_change": 0.507535
+      },
+      {
+        "code": "referral_age_elevated",
+        "reason": "The referral has been open for 30 days since clinic receipt.",
+        "evidence": "days_since_referral_received=30",
+        "estimated_probability_change": 0.228522
+      },
+      {
+        "code": "labs_missing",
+        "reason": "Supporting laboratory documents are missing.",
+        "evidence": "labs_received=false",
+        "estimated_probability_change": 0.114639
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-003059",
+    "delay_probability": 0.89387,
+    "risk_category": "HIGH",
+    "priority_rank": 4,
+    "priority_score": 92.39,
+    "summary": "The referral has been open for 13 days since clinic receipt. Prior authorization is required but has not been started. The payer has a high synthetic authorization-friction score. Supporting laboratory documents are missing. 2 of 4 patient-contact attempts were unsuccessful.",
+    "missing_documents": [
+      "Laboratory documents"
+    ],
+    "top_factors": [
+      {
+        "code": "referral_age_elevated",
+        "reason": "The referral has been open for 13 days since clinic receipt.",
+        "evidence": "days_since_referral_received=13",
+        "estimated_probability_change": 0.116458
+      },
+      {
+        "code": "authorization_not_started",
+        "reason": "Prior authorization is required but has not been started.",
+        "evidence": "prior_auth_required=true; prior_auth_status=not_started",
+        "estimated_probability_change": 0.108004
+      },
+      {
+        "code": "payer_friction_high",
+        "reason": "The payer has a high synthetic authorization-friction score.",
+        "evidence": "payer_friction_score=83.2/100",
+        "estimated_probability_change": 0.063332
+      },
+      {
+        "code": "labs_missing",
+        "reason": "Supporting laboratory documents are missing.",
+        "evidence": "labs_received=false",
+        "estimated_probability_change": 0.042169
+      },
+      {
+        "code": "unsuccessful_patient_contact",
+        "reason": "2 of 4 patient-contact attempts were unsuccessful.",
+        "evidence": "missed_patient_calls=2; patient_contact_attempts=4",
+        "estimated_probability_change": 0.010852
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-009552",
+    "delay_probability": 0.880863,
+    "risk_category": "HIGH",
+    "priority_rank": 5,
+    "priority_score": 92.26,
+    "summary": "The referral has been open for 16 days since clinic receipt. Patient scheduling difficulty is recorded as high. Supporting laboratory documents are missing. 1 of 2 patient-contact attempts were unsuccessful. The pending authorization is 10.9 days beyond the payer's historical average.",
+    "missing_documents": [
+      "Laboratory documents"
+    ],
+    "top_factors": [
+      {
+        "code": "referral_age_elevated",
+        "reason": "The referral has been open for 16 days since clinic receipt.",
+        "evidence": "days_since_referral_received=16",
+        "estimated_probability_change": 0.22876
+      },
+      {
+        "code": "scheduling_difficulty_high",
+        "reason": "Patient scheduling difficulty is recorded as high.",
+        "evidence": "patient_scheduling_difficulty=high",
+        "estimated_probability_change": 0.145071
+      },
+      {
+        "code": "labs_missing",
+        "reason": "Supporting laboratory documents are missing.",
+        "evidence": "labs_received=false",
+        "estimated_probability_change": 0.087257
+      },
+      {
+        "code": "unsuccessful_patient_contact",
+        "reason": "1 of 2 patient-contact attempts were unsuccessful.",
+        "evidence": "missed_patient_calls=1; patient_contact_attempts=2",
+        "estimated_probability_change": 0.052526
+      },
+      {
+        "code": "authorization_over_expected_time",
+        "reason": "The pending authorization is 10.9 days beyond the payer's historical average.",
+        "evidence": "days_over_expected_auth_time=10.9",
+        "estimated_probability_change": null
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-003849",
+    "delay_probability": 0.875384,
+    "risk_category": "HIGH",
+    "priority_rank": 6,
+    "priority_score": 91.9,
+    "summary": "The referral has been open for 14 days since clinic receipt. The payer has a high synthetic authorization-friction score. The physician signature is missing. A financial-assistance workflow is needed. The pending authorization is 5.4 days beyond the payer's historical average.",
+    "missing_documents": [
+      "Physician signature"
+    ],
+    "top_factors": [
+      {
+        "code": "referral_age_elevated",
+        "reason": "The referral has been open for 14 days since clinic receipt.",
+        "evidence": "days_since_referral_received=14",
+        "estimated_probability_change": 0.143534
+      },
+      {
+        "code": "payer_friction_high",
+        "reason": "The payer has a high synthetic authorization-friction score.",
+        "evidence": "payer_friction_score=83.2/100",
+        "estimated_probability_change": 0.080949
+      },
+      {
+        "code": "physician_signature_missing",
+        "reason": "The physician signature is missing.",
+        "evidence": "physician_signature_received=false",
+        "estimated_probability_change": 0.072649
+      },
+      {
+        "code": "financial_assistance_workflow",
+        "reason": "A financial-assistance workflow is needed.",
+        "evidence": "financial_assistance_needed=true",
+        "estimated_probability_change": 0.004033
+      },
+      {
+        "code": "authorization_over_expected_time",
+        "reason": "The pending authorization is 5.4 days beyond the payer's historical average.",
+        "evidence": "days_over_expected_auth_time=5.4",
+        "estimated_probability_change": null
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-009472",
+    "delay_probability": 0.874667,
+    "risk_category": "HIGH",
+    "priority_rank": 7,
+    "priority_score": 91.85,
+    "summary": "The referral has been open for 19 days since clinic receipt. The payer has an elevated synthetic authorization-friction score. Patient scheduling difficulty is recorded as high. 3 of 3 patient-contact attempts were unsuccessful. A financial-assistance workflow is needed.",
+    "missing_documents": [],
+    "top_factors": [
+      {
+        "code": "referral_age_elevated",
+        "reason": "The referral has been open for 19 days since clinic receipt.",
+        "evidence": "days_since_referral_received=19",
+        "estimated_probability_change": 0.21036
+      },
+      {
+        "code": "payer_friction_elevated",
+        "reason": "The payer has an elevated synthetic authorization-friction score.",
+        "evidence": "payer_friction_score=69.0/100",
+        "estimated_probability_change": 0.097989
+      },
+      {
+        "code": "scheduling_difficulty_high",
+        "reason": "Patient scheduling difficulty is recorded as high.",
+        "evidence": "patient_scheduling_difficulty=high",
+        "estimated_probability_change": 0.090538
+      },
+      {
+        "code": "unsuccessful_patient_contact",
+        "reason": "3 of 3 patient-contact attempts were unsuccessful.",
+        "evidence": "missed_patient_calls=3; patient_contact_attempts=3",
+        "estimated_probability_change": 0.058001
+      },
+      {
+        "code": "financial_assistance_workflow",
+        "reason": "A financial-assistance workflow is needed.",
+        "evidence": "financial_assistance_needed=true",
+        "estimated_probability_change": 0.023667
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-000283",
+    "delay_probability": 0.873852,
+    "risk_category": "HIGH",
+    "priority_rank": 8,
+    "priority_score": 91.8,
+    "summary": "The referral has been open for 14 days since clinic receipt. The payer has an elevated synthetic authorization-friction score. 2 of 3 patient-contact attempts were unsuccessful. The pending authorization is 6.6 days beyond the payer's historical average.",
+    "missing_documents": [],
+    "top_factors": [
+      {
+        "code": "referral_age_elevated",
+        "reason": "The referral has been open for 14 days since clinic receipt.",
+        "evidence": "days_since_referral_received=14",
+        "estimated_probability_change": 0.215362
+      },
+      {
+        "code": "payer_friction_elevated",
+        "reason": "The payer has an elevated synthetic authorization-friction score.",
+        "evidence": "payer_friction_score=69.0/100",
+        "estimated_probability_change": 0.097638
+      },
+      {
+        "code": "unsuccessful_patient_contact",
+        "reason": "2 of 3 patient-contact attempts were unsuccessful.",
+        "evidence": "missed_patient_calls=2; patient_contact_attempts=3",
+        "estimated_probability_change": 0.076019
+      },
+      {
+        "code": "authorization_over_expected_time",
+        "reason": "The pending authorization is 6.6 days beyond the payer's historical average.",
+        "evidence": "days_over_expected_auth_time=6.6",
+        "estimated_probability_change": null
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-009630",
+    "delay_probability": 0.883334,
+    "risk_category": "HIGH",
+    "priority_rank": 9,
+    "priority_score": 91.71,
+    "summary": "The referral has been open for 13 days since clinic receipt. The physician signature is missing. Supporting clinical notes are missing. The pending authorization is 7.9 days beyond the payer's historical average.",
+    "missing_documents": [
+      "Physician signature",
+      "Clinical notes"
+    ],
+    "top_factors": [
+      {
+        "code": "referral_age_elevated",
+        "reason": "The referral has been open for 13 days since clinic receipt.",
+        "evidence": "days_since_referral_received=13",
+        "estimated_probability_change": 0.322992
+      },
+      {
+        "code": "physician_signature_missing",
+        "reason": "The physician signature is missing.",
+        "evidence": "physician_signature_received=false",
+        "estimated_probability_change": 0.063508
+      },
+      {
+        "code": "clinical_notes_missing",
+        "reason": "Supporting clinical notes are missing.",
+        "evidence": "clinical_notes_received=false",
+        "estimated_probability_change": 0.051674
+      },
+      {
+        "code": "authorization_over_expected_time",
+        "reason": "The pending authorization is 7.9 days beyond the payer's historical average.",
+        "evidence": "days_over_expected_auth_time=7.9",
+        "estimated_probability_change": null
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-006298",
+    "delay_probability": 0.926034,
+    "risk_category": "HIGH",
+    "priority_rank": 10,
+    "priority_score": 90.9,
+    "summary": "Prior authorization was denied. The payer has a high synthetic authorization-friction score. Patient scheduling difficulty is recorded as high. 1 of 2 patient-contact attempts were unsuccessful. Supporting laboratory documents are missing.",
+    "missing_documents": [
+      "Laboratory documents"
+    ],
+    "top_factors": [
+      {
+        "code": "authorization_denied",
+        "reason": "Prior authorization was denied.",
+        "evidence": "prior_auth_status=denied",
+        "estimated_probability_change": 0.190077
+      },
+      {
+        "code": "payer_friction_high",
+        "reason": "The payer has a high synthetic authorization-friction score.",
+        "evidence": "payer_friction_score=83.2/100",
+        "estimated_probability_change": 0.127501
+      },
+      {
+        "code": "scheduling_difficulty_high",
+        "reason": "Patient scheduling difficulty is recorded as high.",
+        "evidence": "patient_scheduling_difficulty=high",
+        "estimated_probability_change": 0.090232
+      },
+      {
+        "code": "unsuccessful_patient_contact",
+        "reason": "1 of 2 patient-contact attempts were unsuccessful.",
+        "evidence": "missed_patient_calls=1; patient_contact_attempts=2",
+        "estimated_probability_change": 0.050691
+      },
+      {
+        "code": "labs_missing",
+        "reason": "Supporting laboratory documents are missing.",
+        "evidence": "labs_received=false",
+        "estimated_probability_change": 0.024878
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-005251",
+    "delay_probability": 0.856566,
+    "risk_category": "HIGH",
+    "priority_rank": 11,
+    "priority_score": 90.68,
+    "summary": "The referral has been open for 14 days since clinic receipt. The physician signature is missing. Patient scheduling difficulty is recorded as high. 2 of 3 patient-contact attempts were unsuccessful. The pending authorization is 8.9 days beyond the payer's historical average.",
+    "missing_documents": [
+      "Physician signature"
+    ],
+    "top_factors": [
+      {
+        "code": "referral_age_elevated",
+        "reason": "The referral has been open for 14 days since clinic receipt.",
+        "evidence": "days_since_referral_received=14",
+        "estimated_probability_change": 0.145236
+      },
+      {
+        "code": "physician_signature_missing",
+        "reason": "The physician signature is missing.",
+        "evidence": "physician_signature_received=false",
+        "estimated_probability_change": 0.072976
+      },
+      {
+        "code": "scheduling_difficulty_high",
+        "reason": "Patient scheduling difficulty is recorded as high.",
+        "evidence": "patient_scheduling_difficulty=high",
+        "estimated_probability_change": 0.039522
+      },
+      {
+        "code": "unsuccessful_patient_contact",
+        "reason": "2 of 3 patient-contact attempts were unsuccessful.",
+        "evidence": "missed_patient_calls=2; patient_contact_attempts=3",
+        "estimated_probability_change": 0.038033
+      },
+      {
+        "code": "authorization_over_expected_time",
+        "reason": "The pending authorization is 8.9 days beyond the payer's historical average.",
+        "evidence": "days_over_expected_auth_time=8.9",
+        "estimated_probability_change": null
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-000841",
+    "delay_probability": 0.85569,
+    "risk_category": "HIGH",
+    "priority_rank": 12,
+    "priority_score": 90.62,
+    "summary": "Prior authorization was denied. The referral has been open for 15 days since clinic receipt. 4 of 6 patient-contact attempts were unsuccessful. Patient scheduling difficulty is recorded as high. A financial-assistance workflow is needed.",
+    "missing_documents": [],
+    "top_factors": [
+      {
+        "code": "authorization_denied",
+        "reason": "Prior authorization was denied.",
+        "evidence": "prior_auth_status=denied",
+        "estimated_probability_change": 0.249856
+      },
+      {
+        "code": "referral_age_elevated",
+        "reason": "The referral has been open for 15 days since clinic receipt.",
+        "evidence": "days_since_referral_received=15",
+        "estimated_probability_change": 0.120293
+      },
+      {
+        "code": "unsuccessful_patient_contact",
+        "reason": "4 of 6 patient-contact attempts were unsuccessful.",
+        "evidence": "missed_patient_calls=4; patient_contact_attempts=6",
+        "estimated_probability_change": 0.063412
+      },
+      {
+        "code": "scheduling_difficulty_high",
+        "reason": "Patient scheduling difficulty is recorded as high.",
+        "evidence": "patient_scheduling_difficulty=high",
+        "estimated_probability_change": 0.060693
+      },
+      {
+        "code": "financial_assistance_workflow",
+        "reason": "A financial-assistance workflow is needed.",
+        "evidence": "financial_assistance_needed=true",
+        "estimated_probability_change": 0.024196
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-002861",
+    "delay_probability": 0.884595,
+    "risk_category": "HIGH",
+    "priority_rank": 13,
+    "priority_score": 90.36,
+    "summary": "Prior authorization was denied. The payer has an elevated synthetic authorization-friction score. Patient scheduling difficulty is recorded as high. The referral has been open for 11 days since clinic receipt. 1 of 1 patient-contact attempts were unsuccessful.",
+    "missing_documents": [],
+    "top_factors": [
+      {
+        "code": "authorization_denied",
+        "reason": "Prior authorization was denied.",
+        "evidence": "prior_auth_status=denied",
+        "estimated_probability_change": 0.262793
+      },
+      {
+        "code": "payer_friction_elevated",
+        "reason": "The payer has an elevated synthetic authorization-friction score.",
+        "evidence": "payer_friction_score=69.0/100",
+        "estimated_probability_change": 0.103822
+      },
+      {
+        "code": "scheduling_difficulty_high",
+        "reason": "Patient scheduling difficulty is recorded as high.",
+        "evidence": "patient_scheduling_difficulty=high",
+        "estimated_probability_change": 0.098431
+      },
+      {
+        "code": "referral_age_elevated",
+        "reason": "The referral has been open for 11 days since clinic receipt.",
+        "evidence": "days_since_referral_received=11",
+        "estimated_probability_change": 0.077677
+      },
+      {
+        "code": "unsuccessful_patient_contact",
+        "reason": "1 of 1 patient-contact attempts were unsuccessful.",
+        "evidence": "missed_patient_calls=1; patient_contact_attempts=1",
+        "estimated_probability_change": 0.043128
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-009755",
+    "delay_probability": 0.886141,
+    "risk_category": "HIGH",
+    "priority_rank": 14,
+    "priority_score": 89.74,
+    "summary": "Prior authorization is required but has not been started. The physician signature is missing. The referring office's synthetic average response time is 6.8 days. A financial-assistance workflow is needed.",
+    "missing_documents": [
+      "Physician signature"
+    ],
+    "top_factors": [
+      {
+        "code": "authorization_not_started",
+        "reason": "Prior authorization is required but has not been started.",
+        "evidence": "prior_auth_required=true; prior_auth_status=not_started",
+        "estimated_probability_change": 0.31062
+      },
+      {
+        "code": "physician_signature_missing",
+        "reason": "The physician signature is missing.",
+        "evidence": "physician_signature_received=false",
+        "estimated_probability_change": 0.231873
+      },
+      {
+        "code": "referring_office_response_slow",
+        "reason": "The referring office's synthetic average response time is 6.8 days.",
+        "evidence": "referring_office_avg_response_days=6.8",
+        "estimated_probability_change": 0.049282
+      },
+      {
+        "code": "financial_assistance_workflow",
+        "reason": "A financial-assistance workflow is needed.",
+        "evidence": "financial_assistance_needed=true",
+        "estimated_probability_change": 0.021902
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-006716",
+    "delay_probability": 0.8409,
+    "risk_category": "HIGH",
+    "priority_rank": 15,
+    "priority_score": 89.66,
+    "summary": "The referral has been open for 18 days since clinic receipt. 3 of 5 patient-contact attempts were unsuccessful. Supporting clinical notes are missing. Supporting laboratory documents are missing.",
+    "missing_documents": [
+      "Clinical notes",
+      "Laboratory documents"
+    ],
+    "top_factors": [
+      {
+        "code": "referral_age_elevated",
+        "reason": "The referral has been open for 18 days since clinic receipt.",
+        "evidence": "days_since_referral_received=18",
+        "estimated_probability_change": 0.198076
+      },
+      {
+        "code": "unsuccessful_patient_contact",
+        "reason": "3 of 5 patient-contact attempts were unsuccessful.",
+        "evidence": "missed_patient_calls=3; patient_contact_attempts=5",
+        "estimated_probability_change": 0.190139
+      },
+      {
+        "code": "clinical_notes_missing",
+        "reason": "Supporting clinical notes are missing.",
+        "evidence": "clinical_notes_received=false",
+        "estimated_probability_change": 0.066661
+      },
+      {
+        "code": "labs_missing",
+        "reason": "Supporting laboratory documents are missing.",
+        "evidence": "labs_received=false",
+        "estimated_probability_change": 0.026692
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-008724",
+    "delay_probability": 0.870725,
+    "risk_category": "HIGH",
+    "priority_rank": 16,
+    "priority_score": 89.46,
+    "summary": "The referral has been open for 11 days since clinic receipt. Supporting laboratory documents are missing. Supporting clinical notes are missing. 1 of 1 patient-contact attempts were unsuccessful. The pending authorization is 6.7 days beyond the payer's historical average.",
+    "missing_documents": [
+      "Clinical notes",
+      "Laboratory documents"
+    ],
+    "top_factors": [
+      {
+        "code": "referral_age_elevated",
+        "reason": "The referral has been open for 11 days since clinic receipt.",
+        "evidence": "days_since_referral_received=11",
+        "estimated_probability_change": 0.165759
+      },
+      {
+        "code": "labs_missing",
+        "reason": "Supporting laboratory documents are missing.",
+        "evidence": "labs_received=false",
+        "estimated_probability_change": 0.05332
+      },
+      {
+        "code": "clinical_notes_missing",
+        "reason": "Supporting clinical notes are missing.",
+        "evidence": "clinical_notes_received=false",
+        "estimated_probability_change": 0.047778
+      },
+      {
+        "code": "unsuccessful_patient_contact",
+        "reason": "1 of 1 patient-contact attempts were unsuccessful.",
+        "evidence": "missed_patient_calls=1; patient_contact_attempts=1",
+        "estimated_probability_change": 0.039864
+      },
+      {
+        "code": "authorization_over_expected_time",
+        "reason": "The pending authorization is 6.7 days beyond the payer's historical average.",
+        "evidence": "days_over_expected_auth_time=6.7",
+        "estimated_probability_change": null
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-004598",
+    "delay_probability": 0.832975,
+    "risk_category": "HIGH",
+    "priority_rank": 17,
+    "priority_score": 89.14,
+    "summary": "The referral has been open for 19 days since clinic receipt. Supporting clinical notes are missing. The payer has an elevated synthetic authorization-friction score. The pending authorization is 11.6 days beyond the payer's historical average.",
+    "missing_documents": [
+      "Clinical notes"
+    ],
+    "top_factors": [
+      {
+        "code": "referral_age_elevated",
+        "reason": "The referral has been open for 19 days since clinic receipt.",
+        "evidence": "days_since_referral_received=19",
+        "estimated_probability_change": 0.407602
+      },
+      {
+        "code": "clinical_notes_missing",
+        "reason": "Supporting clinical notes are missing.",
+        "evidence": "clinical_notes_received=false",
+        "estimated_probability_change": 0.233779
+      },
+      {
+        "code": "payer_friction_elevated",
+        "reason": "The payer has an elevated synthetic authorization-friction score.",
+        "evidence": "payer_friction_score=69.0/100",
+        "estimated_probability_change": 0.090998
+      },
+      {
+        "code": "authorization_over_expected_time",
+        "reason": "The pending authorization is 11.6 days beyond the payer's historical average.",
+        "evidence": "days_over_expected_auth_time=11.6",
+        "estimated_probability_change": null
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-005718",
+    "delay_probability": 0.885398,
+    "risk_category": "HIGH",
+    "priority_rank": 18,
+    "priority_score": 88.98,
+    "summary": "Prior authorization was denied. The payer has a high synthetic authorization-friction score. Supporting clinical notes are missing. 1 of 1 patient-contact attempts were unsuccessful.",
+    "missing_documents": [
+      "Clinical notes"
+    ],
+    "top_factors": [
+      {
+        "code": "authorization_denied",
+        "reason": "Prior authorization was denied.",
+        "evidence": "prior_auth_status=denied",
+        "estimated_probability_change": 0.208524
+      },
+      {
+        "code": "payer_friction_high",
+        "reason": "The payer has a high synthetic authorization-friction score.",
+        "evidence": "payer_friction_score=83.2/100",
+        "estimated_probability_change": 0.109335
+      },
+      {
+        "code": "clinical_notes_missing",
+        "reason": "Supporting clinical notes are missing.",
+        "evidence": "clinical_notes_received=false",
+        "estimated_probability_change": 0.066293
+      },
+      {
+        "code": "unsuccessful_patient_contact",
+        "reason": "1 of 1 patient-contact attempts were unsuccessful.",
+        "evidence": "missed_patient_calls=1; patient_contact_attempts=1",
+        "estimated_probability_change": 0.018973
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-005891",
+    "delay_probability": 0.858669,
+    "risk_category": "HIGH",
+    "priority_rank": 19,
+    "priority_score": 88.67,
+    "summary": "Prior authorization was denied. The referral has been open for 11 days since clinic receipt. The physician signature is missing. Supporting clinical notes are missing.",
+    "missing_documents": [
+      "Physician signature",
+      "Clinical notes"
+    ],
+    "top_factors": [
+      {
+        "code": "authorization_denied",
+        "reason": "Prior authorization was denied.",
+        "evidence": "prior_auth_status=denied",
+        "estimated_probability_change": 0.317093
+      },
+      {
+        "code": "referral_age_elevated",
+        "reason": "The referral has been open for 11 days since clinic receipt.",
+        "evidence": "days_since_referral_received=11",
+        "estimated_probability_change": 0.133931
+      },
+      {
+        "code": "physician_signature_missing",
+        "reason": "The physician signature is missing.",
+        "evidence": "physician_signature_received=false",
+        "estimated_probability_change": 0.03926
+      },
+      {
+        "code": "clinical_notes_missing",
+        "reason": "Supporting clinical notes are missing.",
+        "evidence": "clinical_notes_received=false",
+        "estimated_probability_change": 0.008291
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-009180",
+    "delay_probability": 0.820952,
+    "risk_category": "HIGH",
+    "priority_rank": 20,
+    "priority_score": 88.36,
+    "summary": "The referral has been open for 15 days since clinic receipt. Supporting laboratory documents are missing. 1 of 1 patient-contact attempts were unsuccessful. The pending authorization is 11.8 days beyond the payer's historical average.",
+    "missing_documents": [
+      "Laboratory documents"
+    ],
+    "top_factors": [
+      {
+        "code": "referral_age_elevated",
+        "reason": "The referral has been open for 15 days since clinic receipt.",
+        "evidence": "days_since_referral_received=15",
+        "estimated_probability_change": 0.338394
+      },
+      {
+        "code": "labs_missing",
+        "reason": "Supporting laboratory documents are missing.",
+        "evidence": "labs_received=false",
+        "estimated_probability_change": 0.165407
+      },
+      {
+        "code": "unsuccessful_patient_contact",
+        "reason": "1 of 1 patient-contact attempts were unsuccessful.",
+        "evidence": "missed_patient_calls=1; patient_contact_attempts=1",
+        "estimated_probability_change": 0.114419
+      },
+      {
+        "code": "authorization_over_expected_time",
+        "reason": "The pending authorization is 11.8 days beyond the payer's historical average.",
+        "evidence": "days_over_expected_auth_time=11.8",
+        "estimated_probability_change": null
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-003466",
+    "delay_probability": 0.863202,
+    "risk_category": "HIGH",
+    "priority_rank": 21,
+    "priority_score": 88.25,
+    "summary": "Prior authorization was denied. Supporting clinical notes are missing. The payer has an elevated synthetic authorization-friction score. A financial-assistance workflow is needed.",
+    "missing_documents": [
+      "Clinical notes"
+    ],
+    "top_factors": [
+      {
+        "code": "authorization_denied",
+        "reason": "Prior authorization was denied.",
+        "evidence": "prior_auth_status=denied",
+        "estimated_probability_change": 0.481357
+      },
+      {
+        "code": "clinical_notes_missing",
+        "reason": "Supporting clinical notes are missing.",
+        "evidence": "clinical_notes_received=false",
+        "estimated_probability_change": 0.065559
+      },
+      {
+        "code": "payer_friction_elevated",
+        "reason": "The payer has an elevated synthetic authorization-friction score.",
+        "evidence": "payer_friction_score=69.0/100",
+        "estimated_probability_change": 0.064074
+      },
+      {
+        "code": "financial_assistance_workflow",
+        "reason": "A financial-assistance workflow is needed.",
+        "evidence": "financial_assistance_needed=true",
+        "estimated_probability_change": 0.048733
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-006436",
+    "delay_probability": 0.851357,
+    "risk_category": "HIGH",
+    "priority_rank": 22,
+    "priority_score": 88.2,
+    "summary": "The referral has been open for 11 days since clinic receipt. The payer has a high synthetic authorization-friction score. 1 of 2 patient-contact attempts were unsuccessful. A financial-assistance workflow is needed. The pending authorization is 2.4 days beyond the payer's historical average.",
+    "missing_documents": [],
+    "top_factors": [
+      {
+        "code": "referral_age_elevated",
+        "reason": "The referral has been open for 11 days since clinic receipt.",
+        "evidence": "days_since_referral_received=11",
+        "estimated_probability_change": 0.229844
+      },
+      {
+        "code": "payer_friction_high",
+        "reason": "The payer has a high synthetic authorization-friction score.",
+        "evidence": "payer_friction_score=83.2/100",
+        "estimated_probability_change": 0.154303
+      },
+      {
+        "code": "unsuccessful_patient_contact",
+        "reason": "1 of 2 patient-contact attempts were unsuccessful.",
+        "evidence": "missed_patient_calls=1; patient_contact_attempts=2",
+        "estimated_probability_change": 0.116
+      },
+      {
+        "code": "financial_assistance_workflow",
+        "reason": "A financial-assistance workflow is needed.",
+        "evidence": "financial_assistance_needed=true",
+        "estimated_probability_change": 0.064958
+      },
+      {
+        "code": "authorization_over_expected_time",
+        "reason": "The pending authorization is 2.4 days beyond the payer's historical average.",
+        "evidence": "days_over_expected_auth_time=2.4",
+        "estimated_probability_change": null
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-003980",
+    "delay_probability": 0.860745,
+    "risk_category": "HIGH",
+    "priority_rank": 23,
+    "priority_score": 88.09,
+    "summary": "Prior authorization is required but has not been started. Supporting laboratory documents are missing. The payer has an elevated synthetic authorization-friction score. Patient scheduling difficulty is recorded as high.",
+    "missing_documents": [
+      "Laboratory documents"
+    ],
+    "top_factors": [
+      {
+        "code": "authorization_not_started",
+        "reason": "Prior authorization is required but has not been started.",
+        "evidence": "prior_auth_required=true; prior_auth_status=not_started",
+        "estimated_probability_change": 0.332067
+      },
+      {
+        "code": "labs_missing",
+        "reason": "Supporting laboratory documents are missing.",
+        "evidence": "labs_received=false",
+        "estimated_probability_change": 0.082827
+      },
+      {
+        "code": "payer_friction_elevated",
+        "reason": "The payer has an elevated synthetic authorization-friction score.",
+        "evidence": "payer_friction_score=69.0/100",
+        "estimated_probability_change": 0.046953
+      },
+      {
+        "code": "scheduling_difficulty_high",
+        "reason": "Patient scheduling difficulty is recorded as high.",
+        "evidence": "patient_scheduling_difficulty=high",
+        "estimated_probability_change": 0.010218
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-000592",
+    "delay_probability": 0.924843,
+    "risk_category": "HIGH",
+    "priority_rank": 24,
+    "priority_score": 87.97,
+    "summary": "Prior authorization is required but has not been started. The physician signature is missing. The payer has a high synthetic authorization-friction score. Patient scheduling difficulty is recorded as high.",
+    "missing_documents": [
+      "Physician signature"
+    ],
+    "top_factors": [
+      {
+        "code": "authorization_not_started",
+        "reason": "Prior authorization is required but has not been started.",
+        "evidence": "prior_auth_required=true; prior_auth_status=not_started",
+        "estimated_probability_change": 0.285578
+      },
+      {
+        "code": "physician_signature_missing",
+        "reason": "The physician signature is missing.",
+        "evidence": "physician_signature_received=false",
+        "estimated_probability_change": 0.120303
+      },
+      {
+        "code": "payer_friction_high",
+        "reason": "The payer has a high synthetic authorization-friction score.",
+        "evidence": "payer_friction_score=83.2/100",
+        "estimated_probability_change": 0.103161
+      },
+      {
+        "code": "scheduling_difficulty_high",
+        "reason": "Patient scheduling difficulty is recorded as high.",
+        "evidence": "patient_scheduling_difficulty=high",
+        "estimated_probability_change": 0.019269
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  },
+  {
+    "referral_id": "REF-009948",
+    "delay_probability": 0.890907,
+    "risk_category": "HIGH",
+    "priority_rank": 25,
+    "priority_score": 87.91,
+    "summary": "Prior authorization is required but has not been started. The physician signature is missing. The payer has an elevated synthetic authorization-friction score. 1 of 2 patient-contact attempts were unsuccessful.",
+    "missing_documents": [
+      "Physician signature"
+    ],
+    "top_factors": [
+      {
+        "code": "authorization_not_started",
+        "reason": "Prior authorization is required but has not been started.",
+        "evidence": "prior_auth_required=true; prior_auth_status=not_started",
+        "estimated_probability_change": 0.256787
+      },
+      {
+        "code": "physician_signature_missing",
+        "reason": "The physician signature is missing.",
+        "evidence": "physician_signature_received=false",
+        "estimated_probability_change": 0.149776
+      },
+      {
+        "code": "payer_friction_elevated",
+        "reason": "The payer has an elevated synthetic authorization-friction score.",
+        "evidence": "payer_friction_score=69.0/100",
+        "estimated_probability_change": 0.072969
+      },
+      {
+        "code": "unsuccessful_patient_contact",
+        "reason": "1 of 2 patient-contact attempts were unsuccessful.",
+        "evidence": "missed_patient_calls=1; patient_contact_attempts=2",
+        "estimated_probability_change": null
+      }
+    ],
+    "sensitivity_note": "Each probability change is a separate model what-if comparison, not a causal effect. Values may overlap and must not be added together."
+  }
+]

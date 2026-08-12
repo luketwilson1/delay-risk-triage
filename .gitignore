@@ -1,0 +1,27 @@
+# Project-local Python environment
+.venv/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.matplotlib-cache/
+
+# Generated project artifacts
+data/referrals.csv
+models/*.pkl
+reports/ranked_referrals.csv
+
+# Notebook and editor noise
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.env
+.env.*
+.streamlit/secrets.toml
+*.log
+
+# Operating-system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+-r requirements.txt
+
+# Tests and static code-quality checks
+pytest>=8.4,<10
+ruff>=0.12,<1

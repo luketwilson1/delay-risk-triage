@@ -1,0 +1,76 @@
+{
+  "selected_model": "random_forest",
+  "selection_metric": "f2",
+  "decision_threshold": 0.43,
+  "target_validation_recall": 0.8,
+  "split": {
+    "train_rows": 6000,
+    "validation_rows": 2000,
+    "test_rows": 2000,
+    "train_delay_rate": 0.45816666666666667,
+    "validation_delay_rate": 0.4585,
+    "test_delay_rate": 0.4585
+  },
+  "validation_metrics": {
+    "logistic_regression": {
+      "accuracy": 0.7075,
+      "precision": 0.6948356807511737,
+      "recall": 0.6455834242093784,
+      "f1": 0.6693046919163369,
+      "f2": 0.6548672566371682,
+      "roc_auc": 0.7698807081987814,
+      "false_negative_rate": 0.3544165757906216,
+      "confusion_matrix": {
+        "true_negative": 823,
+        "false_positive": 260,
+        "false_negative": 325,
+        "true_positive": 592
+      }
+    },
+    "random_forest": {
+      "accuracy": 0.6925,
+      "precision": 0.6553497942386831,
+      "recall": 0.6946564885496184,
+      "f1": 0.6744309158284807,
+      "f2": 0.6864224137931034,
+      "roc_auc": 0.7548169338573433,
+      "false_negative_rate": 0.3053435114503817,
+      "confusion_matrix": {
+        "true_negative": 748,
+        "false_positive": 335,
+        "false_negative": 280,
+        "true_positive": 637
+      }
+    }
+  },
+  "tuned_validation_metrics": {
+    "accuracy": 0.6755,
+    "precision": 0.6114808652246256,
+    "recall": 0.8015267175572519,
+    "f1": 0.6937234544596508,
+    "f2": 0.7546201232032854,
+    "roc_auc": 0.7548169338573433,
+    "false_negative_rate": 0.1984732824427481,
+    "confusion_matrix": {
+      "true_negative": 616,
+      "false_positive": 467,
+      "false_negative": 182,
+      "true_positive": 735
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.663,
+    "precision": 0.6039349871685201,
+    "recall": 0.7699018538713195,
+    "f1": 0.6768935762224353,
+    "f2": 0.7297911928881539,
+    "roc_auc": 0.7338182740902075,
+    "false_negative_rate": 0.2300981461286805,
+    "confusion_matrix": {
+      "true_negative": 620,
+      "false_positive": 463,
+      "false_negative": 211,
+      "true_positive": 706
+    }
+  }
+}
